@@ -1,0 +1,7 @@
+{
+  "name": "Nexus Vault - Logistics Management",
+  "description": "Enterprise-grade Transport & Storage Management System for chemical & petroleum logistics, featuring live dashboards, storage visualization, and role-based access.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
